@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link
+      rel="icon"
+      href="resources/favicon.ico"
+      type="image/x-icon"
+      sizes="96x96"
+    />
+
+    <title>Contact Page | devChallenges.io</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+    <!--You are welcome to delete these styles or modify them in your own stylesheet -->
+    <style>
+      .be-vietnam-pro-regular {
+  font-family: "Be Vietnam Pro", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+.be-vietnam-pro-semibold {
+  font-family: "Be Vietnam Pro", sans-serif;
+  font-weight: 600;
+  font-style: normal;
+}
+.be-vietnam-pro-bold {
+  font-family: "Be Vietnam Pro", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+      /* shared styles */
+      .light-grey {
+        color: #CDD5E0;
+      }
+      .reddish {
+        color: #B4436D;
+      }
+
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        height: 100vh;
+        background-image: url('resources/background.svg');
+        font-size: 1rem;
+      }
+
+      .contact-page{
+        border: 5px dashed darkblue;
+      }
+      .contact-page-content {
+        border: 4px dashed firebrick;
+        color: #111729;
+      }
+      .title-content {
+        border: 3px dashed darkcyan;
+        color: #FFFFFF;
+        text-align: center;
+      }
+      .title-content h1 {
+        font-size: 4rem;
+      }
+      .title-content h2 {
+        font-size: 2rem;
+      }
+      .form-content {
+        /* border: 3px dashed aqua; */
+      }
+      form {
+        background-color: #FFFFFF33;
+        padding: 32px;
+        border-radius: 16px;
+      }
+      /* form>div { */
+      .row {
+        display: flex;
+        /* gap: 12px 16px; */
+        gap: 16px;
+        /* width: 100%; */
+        margin-bottom: 20px;
+      }
+      .row div {
+        width: 100%;
+        /* flex-grow: 1; */
+      }
+      label {
+        font-size: 0.875rem;
+        color: #FFFFFF;
+      }
+      input, select, textarea, button {
+        background-color: #FFFFFF;
+        /* color: #111729; */
+        border-radius: 16px;
+        padding: 24px 20px;
+        width: 100%;
+        border: none;
+      }
+      ::placeholder, select, textarea {
+        color: #111729;
+        font-size: 1rem;
+        font-weight: 600;
+      }
+      .button {
+        color: #4036A9;
+        font-size: 1.25rem;
+      }
+
+      .author-info {
+        font-size: 14px;
+        text-align: center;
+        margin-top: 16px;
+        color: rgb(55, 65, 81);
+      }
+
+      .author-info a {
+        text-decoration: none;
+      }
+    </style>
+  </head>
+  <body class="be-vietnam-pro-regular">
+    <header>
+      <nav>
+        <img src="resources/Logo.svg" alt="Logo">
+      </nav>
+    </header>
+    <main>
+      <section class="contact-page">
+        <div class="contact-page-content">
+          <div class="title-content">
+            <h1>Interested in our business pricing?</h1>
+      <h2>Fill out the form to view details and we’ll contact you as soon as possible.</h2>
+          </div>
+          <div class="form-content">
+            <form>
+              <div class="row">
+                <div>
+                  <label for="name">Name</label>
+          <input type="text" class="be-vietnam-pro-semibold" name="name" id="name" placeholder="Ethan Johnson">
+                </div>
+                <div>           
+                  <label for="email">Company Email</label>
+                  <input type="email" class="be-vietnam-pro-semibold" name="email" id="email" placeholder="ethan@johnson.com">
+                </div>
+              </div>
+              <div class="row">
+                <div>
+                  <label for="size">Company Size</label>
+                  <input type="text" class="be-vietnam-pro-semibold" name="size" id="size" placeholder="50-100 employees">
+                </div>
+                <div>
+                  <label for="subject">Subject</label>
+                  <select class="be-vietnam-pro-semibold" name="subject" id="subject">
+                    <option value="building landing pages">Building Landing pages</option>
+                    <option value="enhancing user interaction">Enhancing user interaction</option>
+                  </select>
+                </div>
+              </div>
+      <label for="message">Message</label>
+      <div class="row">
+        <textarea class="be-vietnam-pro-semibold" name="message" id="message" rows="8">50-100 employees</textarea>
+      </div>
+      <div class="row">
+        <button class="button be-vietnam-pro-bold">Contact Sales</button>
+      </div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+         
+    <div class="author-info">
+      Coded by <a href="#">Your Name Here</a> | Challenge by
+      <a href="https://www.devchallenges.io?ref=challenge" target="_blank"
+        >devChallenges.io</a
+      >.
+    </div>
+  </body>
+</html>
