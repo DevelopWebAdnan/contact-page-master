@@ -43,6 +43,9 @@
         color: #B4436D;
       }
 
+      /* Box-shadow */
+/* box-shadow: 0px 30px 100px 0px rgba(17, 23, 41, 0.15); */
+
       * {
         margin: 0;
         padding: 0;
@@ -50,31 +53,47 @@
       }
 
       body {
-        height: 100vh;
+        /* height: 100vh; */
         background-image: url('resources/background.svg');
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: cover;
         font-size: 1rem;
       }
 
+      /* header styles */
+      .header {
+        max-width: 1150px;
+        margin: 20px auto;
+      }
       .contact-page{
         border: 5px dashed darkblue;
       }
       .contact-page-content {
         border: 4px dashed firebrick;
         color: #111729;
+        /* width: 50%; */
+        /* margin: 50px auto; */
       }
       .title-content {
         border: 3px dashed darkcyan;
         color: #FFFFFF;
         text-align: center;
+        width: 50%;
+        margin: 50px auto;
       }
       .title-content h1 {
         font-size: 4rem;
+        margin-bottom: 20px;
       }
       .title-content h2 {
         font-size: 2rem;
+        font-weight: 500;
       }
       .form-content {
-        /* border: 3px dashed aqua; */
+        border: 3px dashed aqua;
+        width: 55%;
+        margin: 75px auto 15px;
       }
       form {
         background-color: #FFFFFF33;
@@ -96,14 +115,17 @@
       label {
         font-size: 0.875rem;
         color: #FFFFFF;
+        /* margin-bottom: 10px; */
       }
       input, select, textarea, button {
         background-color: #FFFFFF;
         /* color: #111729; */
         border-radius: 16px;
         padding: 24px 20px;
+        /* padding-right: 40px; */
         width: 100%;
         border: none;
+        margin-top: 5px;
       }
       ::placeholder, select, textarea {
         color: #111729;
@@ -128,7 +150,7 @@
     </style>
   </head>
   <body class="be-vietnam-pro-regular">
-    <header>
+    <header class="header">
       <nav>
         <img src="resources/Logo.svg" alt="Logo">
       </nav>
@@ -155,7 +177,11 @@
               <div class="row">
                 <div>
                   <label for="size">Company Size</label>
-                  <input type="text" class="be-vietnam-pro-semibold" name="size" id="size" placeholder="50-100 employees">
+                  <!-- <input type="text" class="be-vietnam-pro-semibold" name="size" id="size" placeholder="50-100 employees"> -->
+                  <select name="size" class="be-vietnam-pro-semibold" id="size">
+                    <option value="50-100 employees">50-100 employees</option>
+                    <option value="100-500 employees">100-500 employees</option>
+                  </select>
                 </div>
                 <div>
                   <label for="subject">Subject</label>
@@ -164,6 +190,7 @@
                     <option value="enhancing user interaction">Enhancing user interaction</option>
                   </select>
                 </div>
+                <!-- <img src="resources/Expand_down.svg" alt="Expand_down"> -->
               </div>
       <label for="message">Message</label>
       <div class="row">
