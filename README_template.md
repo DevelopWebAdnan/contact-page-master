@@ -46,17 +46,19 @@ Introduce your projects by taking a screenshot or a gif. Try to tell visitors a 
 - What have you learned/improved?
 - Your wisdom? :)
 -->
-
+- I think I have improved my skills on making my webpage responsive, especially the header section and other content sections(title-content, form-content) in the main section.
 ### What I learned
 
 <!-- Use this section to recap over some of your major learnings while working through this project. Writing these out and providing code samples of areas you want to highlight is a great way to reinforce your own knowledge. -->
-
+- When using background-image on the body tag of our webpage, we have to remove the height:100vh; style from the body tag to ensure that the background-image covers the whole body of the webpage. Using the style background-size:cover; may be useful in this case.
+- I learned while working through this project that it is not necessary to specify left-right paddings for large devices like desktop/laptop. Rather just specifying those for small devices only like mobile makes the task of making the webpage responsive easier. Or, we may just use the left-right paddings that we want to specify for small devices generally on all devices. Doing so cuts out our job of making our webpage responsive to some extent, because we do not have to think about making the left-right paddings of the webpage responsive based on different screen sizes.
 ### Useful resources
 
 <!--
 - [Example resource 1](https://www.example.com) - This helped me for XYZ reason. I really liked this pattern and will use it going forward.
 - [Example resource 2](https://www.example.com) - This is an amazing article which helped me finally understand XYZ. I'd recommend it to anyone still learning this concept.
 -->
+- [Solution Editor | devchallenges.io | devChallenges](https://devchallenges.io/editor/solution/70449) - This helped me while building my webpage and make the page responsive as well, according to the provided designs, resources, suggested typography and colors. 
 
 ### Built with
 
@@ -65,22 +67,21 @@ Introduce your projects by taking a screenshot or a gif. Try to tell visitors a 
 - Semantic HTML5 markup
 - CSS custom properties
 - Flexbox
-- CSS Grid
-- [React](https://reactjs.org/)
-- [Vue.js](https://vuejs.org/)
-- [Tailwind](https://tailwindcss.com/)
 
 ## Features
 
 <!-- List the features of your application or follow the template. Don't share the figma file here :) -->
 
 This application/site was created as a submission to a [DevChallenges](https://devchallenges.io/challenges-dashboard) challenge.
-
-## Acknowledgements
+- The features of my application are as follows:
+  - Used media query rules to make the application responsive on mobile, laptop and desktop devices.
+  - Used form element to contain different input elements, dropdowns(select menus), a textarea and a button so that the user can enter his/her information.
+  - Used a background-image, a Google font with different font-sizes, font-weights and colors, and spacing among the elements in the application.
+<!-- ## Acknowledgements -->
 
 <!-- This section should list any articles or add-ons/plugins that helps you to complete the project. This is optional but it will help you in the future. For exmpale -->
 
 ## Author
 
-- Website [your-website.com](https://{your-web-site-link})
-- GitHub [@your-username](https://{github.com/your-usermame})
+- Website [My Portfolio](https://developwebadnan.github.io/web-dev-portfolio/)
+- GitHub [@DevelopWebAdnan](https://github.com/DevelopWebAdnan)

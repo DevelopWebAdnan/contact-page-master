@@ -17,7 +17,6 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
 
-    <!--You are welcome to delete these styles or modify them in your own stylesheet -->
     <style>
       .be-vietnam-pro-regular {
   font-family: "Be Vietnam Pro", sans-serif;
@@ -35,17 +34,6 @@
   font-style: normal;
 }
 
-      /* shared styles */
-      .light-grey {
-        color: #CDD5E0;
-      }
-      .reddish {
-        color: #B4436D;
-      }
-
-      /* Box-shadow */
-/* box-shadow: 0px 30px 100px 0px rgba(17, 23, 41, 0.15); */
-
       * {
         margin: 0;
         padding: 0;
@@ -53,79 +41,71 @@
       }
 
       body {
-        /* height: 100vh; */
         background-image: url('resources/background.svg');
         background-position: center;
         background-repeat: no-repeat;
         background-size: cover;
         font-size: 1rem;
+        padding: 12px;
+        color: #111729;
       }
 
       /* header styles */
       .header {
         max-width: 1150px;
-        margin: 20px auto;
+        margin: 8px auto;
       }
-      .contact-page{
-        border: 5px dashed darkblue;
-      }
-      .contact-page-content {
-        border: 4px dashed firebrick;
-        color: #111729;
-        /* width: 50%; */
-        /* margin: 50px auto; */
-      }
+
+      /* main section styles */
       .title-content {
-        border: 3px dashed darkcyan;
         color: #FFFFFF;
         text-align: center;
-        width: 50%;
-        margin: 50px auto;
+        width: 55%;
+        margin: 36px auto;
       }
       .title-content h1 {
         font-size: 4rem;
-        margin-bottom: 20px;
+        margin-bottom: 18px;
       }
       .title-content h2 {
         font-size: 2rem;
-        font-weight: 500;
+        font-weight: normal;
       }
       .form-content {
-        border: 3px dashed aqua;
-        width: 55%;
-        margin: 75px auto 15px;
+        width: 65%;
+        margin: 72px auto 18px;
+        box-shadow: 0px 30px 100px 0px rgba(17, 23, 41, 0.15);
       }
       form {
         background-color: #FFFFFF33;
         padding: 32px;
         border-radius: 16px;
       }
-      /* form>div { */
       .row {
         display: flex;
-        /* gap: 12px 16px; */
         gap: 16px;
-        /* width: 100%; */
-        margin-bottom: 20px;
+        margin-bottom: 18px;
       }
       .row div {
         width: 100%;
-        /* flex-grow: 1; */
       }
       label {
         font-size: 0.875rem;
         color: #FFFFFF;
-        /* margin-bottom: 10px; */
       }
       input, select, textarea, button {
         background-color: #FFFFFF;
-        /* color: #111729; */
         border-radius: 16px;
-        padding: 24px 20px;
-        /* padding-right: 40px; */
+        padding: 24px 18px;
         width: 100%;
         border: none;
+      }
+      input, select, textarea {
         margin-top: 5px;
+      }
+      textarea {
+        margin-bottom: 18px;
+        resize: none;
       }
       ::placeholder, select, textarea {
         color: #111729;
@@ -147,6 +127,41 @@
       .author-info a {
         text-decoration: none;
       }
+
+      /* responsive styles */
+      @media screen and (max-width: 640px) {
+        .title-content {
+        width: 100%;
+      }
+      .title-content h1 {
+        font-size: 2.5rem;
+      }
+      .title-content h2 {
+        font-size: 1rem;
+        font-weight: normal;
+      }
+       .form-content {
+        width: 100%;
+      }
+      form {
+        padding: 18px 12px;
+      }
+      .row {
+        flex-direction: column;
+      } 
+      }
+      /* for tablet devices */
+      @media screen and (min-width: 641px) and (max-width: 1024px) {
+        .header {
+        max-width: 850px;
+      }
+       .title-content {
+        width: 60%;
+      }
+      .form-content {
+        width: 75%;
+      } 
+      }
     </style>
   </head>
   <body class="be-vietnam-pro-regular">
@@ -156,8 +171,6 @@
       </nav>
     </header>
     <main>
-      <section class="contact-page">
-        <div class="contact-page-content">
           <div class="title-content">
             <h1>Interested in our business pricing?</h1>
       <h2>Fill out the form to view details and we’ll contact you as soon as possible.</h2>
@@ -177,7 +190,6 @@
               <div class="row">
                 <div>
                   <label for="size">Company Size</label>
-                  <!-- <input type="text" class="be-vietnam-pro-semibold" name="size" id="size" placeholder="50-100 employees"> -->
                   <select name="size" class="be-vietnam-pro-semibold" id="size">
                     <option value="50-100 employees">50-100 employees</option>
                     <option value="100-500 employees">100-500 employees</option>
@@ -190,23 +202,16 @@
                     <option value="enhancing user interaction">Enhancing user interaction</option>
                   </select>
                 </div>
-                <!-- <img src="resources/Expand_down.svg" alt="Expand_down"> -->
               </div>
       <label for="message">Message</label>
-      <div class="row">
         <textarea class="be-vietnam-pro-semibold" name="message" id="message" rows="8">50-100 employees</textarea>
-      </div>
-      <div class="row">
         <button class="button be-vietnam-pro-bold">Contact Sales</button>
-      </div>
             </form>
           </div>
-        </div>
-      </section>
     </main>
          
     <div class="author-info">
-      Coded by <a href="#">Your Name Here</a> | Challenge by
+      Coded by <a href="https://developwebadnan.github.io/web-dev-portfolio/">Adnan</a> | Challenge by
       <a href="https://www.devchallenges.io?ref=challenge" target="_blank"
         >devChallenges.io</a
       >.
