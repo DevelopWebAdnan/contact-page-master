@@ -36,7 +36,7 @@
 
 ## Overview
 
-![screenshot](https://i.ibb.co.com/7twJbHXX/screencapture-developwebadnan-github-io-2026-12-02-00-03-45.png)
+![screenshot](https://i.ibb.co.com/JW2phtY2/screencapture-developwebadnan-github-io-2026-12-02-08-27-40.png)
 
 <!--
 Introduce your projects by taking a screenshot or a gif. Try to tell visitors a story about your project by answering:
@@ -57,7 +57,7 @@ Introduce your projects by taking a screenshot or a gif. Try to tell visitors a 
 - [Example resource 2](https://www.example.com) - This is an amazing article which helped me finally understand XYZ. I'd recommend it to anyone still learning this concept.
 -->
 - [Solution Editor | devchallenges.io | devChallenges](https://devchallenges.io/editor/solution/70449) - This helped me while building my webpage and make the page responsive as well, according to the provided designs, resources, typography and colors. 
-- By comparing my webpage with the help of the comparison feature in the above mentioned website ensured that the font-weight of the description at the title-content section is medium rather than normal.
+- By comparing my webpage with the help of the comparison feature in the above mentioned website, I became sure that the font-weight of the description at the title-content section is medium rather than normal.
 ### Built with
 
 <!-- This section should list any major frameworks that you built your project using. Here are a few examples.-->
