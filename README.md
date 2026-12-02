@@ -49,15 +49,15 @@ Introduce your projects by taking a screenshot or a gif. Try to tell visitors a 
 
 <!-- Use this section to recap over some of your major learnings while working through this project. Writing these out and providing code samples of areas you want to highlight is a great way to reinforce your own knowledge. -->
 - When using background-image on the body tag of our webpage, we have to remove the height:100vh; style from the body tag to ensure that the background-image covers the whole body of the webpage. Using the style background-size:cover; may be useful in this case.
-- I learned while working through this project that it is not necessary to specify left-right paddings for large devices like desktop/laptop. Rather just specifying those for small devices only like mobile makes the task of making the webpage responsive easier. Or, we may just use the left-right paddings that we want to specify for small devices generally on all devices. Doing so cuts out our job of making our webpage responsive to some extent, because we do not have to think about making the left-right paddings of the webpage responsive based on different screen sizes.
+- I learned while working through this project that it is not necessary to specify left-right paddings(or margins) for large devices like desktop/laptop. Rather just specifying those for small devices only, like mobile makes the task of making the webpage responsive easier. Or, we may just use the left-right paddings(or margins) that we want to specify for small devices generally on all devices. Doing so cuts out our job of making our webpage responsive to some extent, because we do not have to think about making the left-right paddings(or margins) of the webpage responsive based on different screen sizes.
 ### Useful resources
 
 <!--
 - [Example resource 1](https://www.example.com) - This helped me for XYZ reason. I really liked this pattern and will use it going forward.
 - [Example resource 2](https://www.example.com) - This is an amazing article which helped me finally understand XYZ. I'd recommend it to anyone still learning this concept.
 -->
-- [Solution Editor | devchallenges.io | devChallenges](https://devchallenges.io/editor/solution/70449) - This helped me while building my webpage and make the page responsive as well, according to the provided designs, resources, suggested typography and colors. 
-
+- [Solution Editor | devchallenges.io | devChallenges](https://devchallenges.io/editor/solution/70449) - This helped me while building my webpage and make the page responsive as well, according to the provided designs, resources, typography and colors. 
+- By comparing my webpage with the help of the comparison feature in the above mentioned website ensured that the font-weight of the description at the title-content section is medium rather than normal.
 ### Built with
 
 <!-- This section should list any major frameworks that you built your project using. Here are a few examples.-->
@@ -73,7 +73,7 @@ Introduce your projects by taking a screenshot or a gif. Try to tell visitors a 
 This application/site was created as a submission to a [DevChallenges](https://devchallenges.io/challenges-dashboard) challenge.
 - The features of my application are as follows:
   - Used media query rules to make the application responsive on mobile, laptop and desktop devices.
-  - Used form element to contain different input elements, dropdowns(select menus), a textarea and a button so that the user can enter his/her information.
+  - Used form element to contain different input elements, dropdowns(select menus), a textarea and a button so that a user can enter his/her information.
   - Used a background-image, a Google font with different font-sizes, font-weights and colors, and spacing among the elements in the application.
 <!-- ## Acknowledgements -->
 
